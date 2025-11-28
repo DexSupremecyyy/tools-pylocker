@@ -1,0 +1,16 @@
+# Folder Python
+venv/
+__pycache__/
+
+# File Rahasia & Kunci (HARAM UPLOAD)
+secret.key
+*.key
+
+# File Sampah / Tes
+*.txt
+*.tmp
+*.supremecy
+*.locked
+
+# File Sampah Windows/WSL
+*Zone.Identifier
